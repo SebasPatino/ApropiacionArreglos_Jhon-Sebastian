@@ -1,5 +1,5 @@
 // A. MANIPULACION DE ARREGLOS
-
+console.log(" ====== A.MANIPULACION DE ARREGLOS ======")
 // a. Cree un arreglo llamado verduras con al menos 4 elementos.
 let verduras = ['lechuga', 'tomate', 'cebolla', 'zanahoria'];
 
